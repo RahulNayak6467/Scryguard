@@ -86,7 +86,7 @@ services:
 
   # One-shot: creates the bucket once RustFS is healthy, then exits.
   rustfs-init:
-    image: amazon/aws-cli:2.39.3@sha256:d557b3524475d70dd3104cf44d96568ee3188897b73a6ece2b37aa50e1af362f
+    image: amazon/aws-cli:2.42.5@sha256:4e569d37c0b93893f660946f9b00a442b1172b1c4ba86338a3a1af3937ed62b5
     container_name: scryguard-rustfs-init-test
     restart: 'no'
     depends_on:
